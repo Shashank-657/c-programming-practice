@@ -18,3 +18,4 @@ Structured C programming practice and mini-projects compiled with `gcc -Wall -We
 ```bash
 gcc -Wall -Wextra projects/calculator.c -o out && ./out
 rm -f out
+* `projects/student_records.c` — Binary file I/O (`fread`/`fwrite`) with `struct` records
